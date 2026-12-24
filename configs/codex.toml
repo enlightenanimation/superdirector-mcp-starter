@@ -1,0 +1,6 @@
+# Add this block to ~/.codex/config.toml
+# Human setup guide: https://superdirector.app/docs/mcp
+# After saving, run Codex and complete the browser OAuth 2.0 sign-in (DCR + PKCE S256).
+
+[mcp_servers.superdirector]
+url = "https://superdirector.app/mcp"
