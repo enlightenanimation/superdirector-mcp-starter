@@ -200,9 +200,9 @@ Repository: [enlightenanimation/render-box](https://github.com/enlightenanimatio
 
 | Plan | Monthly Price | Annual Billing (20% off) | Credits / Month | Cloud Render Min / Day | Key Highlights |
 | --- | --- | --- | ---: | ---: | --- |
-| **Free account** | `$0` | `$0` | — | — | Account access, `render_docs`, `render_ops`, and quotes |
-| **Starter** | `$29/mo` | `$23/mo` (`$276/yr`) | `300` | `60` | 7-day free trial with a card; research, scripts, storyboards, finished AI videos, Generative Media, Cloud Render Box, and MCP access |
-| **Growth** | `$199/mo` | `$159/mo` (`$1,908/yr`) | `2,000` | `240` | Everything in Starter plus 2 AI-run accounts (2 Canvases, up to 2 own accounts each), recurring workflows, and auto-publishing to Instagram (carousels and Reels) and X (link-free text posts) |
+| **Free account** | `$0` | `$0` | `20` one-time (MCP starter) | — | Verified free accounts receive a separate one-time 20-credit MCP starter (no card required), `render_docs`, `render_ops`, and quotes |
+| **Starter** | `$29/mo` | `$23/mo` (`$276/yr`) | `300` | `60` | 7-day free trial with a card (separate from the free MCP starter); research, scripts, storyboards, Generative Media, Cloud Render Box (where your connected AI animates, edits, and renders videos), and MCP access |
+| **Growth** | `$199/mo` | `$159/mo` (`$1,908/yr`) | `2,000` | `240` | Everything in Starter plus 2 AI-run accounts (2 Canvases, up to 2 own accounts each), recurring workflows, and auto-publishing to Instagram image carousels and link-free X text posts |
 | **Extra account (Growth add-on)** | `+$99/mo` | — | `+1,000` | — | Recurring add-on on the same subscription |
 
 *Managed service is a separate offer (`$1,500–$20,000` prepaid cycle budget; 25% fee included, capped at `$5,000/cycle`) — see [https://superdirector.app/pricing](https://superdirector.app/pricing) and [https://superdirector.app/facts](https://superdirector.app/facts).*
