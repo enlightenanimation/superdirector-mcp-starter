@@ -1,10 +1,10 @@
 # Superdirector MCP Starter
 
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache--2.0-blue.svg)](LICENSE)
-[![MCP Catalog](https://img.shields.io/badge/MCP-136%20tools%20%C2%B7%205%20layers-111827.svg)](https://superdirector.app/docs/mcp)
+[![MCP Catalog](https://img.shields.io/badge/MCP-147%20tools%20%C2%B7%205%20layers-111827.svg)](https://superdirector.app/docs/mcp)
 [![Auth](https://img.shields.io/badge/Auth-OAuth%202.0%20DCR%20%2B%20PKCE%20S256-0f766e.svg)](https://superdirector.app/docs/mcp)
 
-Connect **Claude Code**, **Claude Desktop**, **ChatGPT**, **Codex**, **Cursor**, **Windsurf**, or Node/Python CI scripts to Superdirector's unified MCP endpoint (`136 tools · 5 layers · OAuth 2.0`) and scoped REST APIs — zero secrets committed.
+Connect **Claude Code**, **Claude Desktop**, **ChatGPT**, **Codex**, **Cursor**, **Windsurf**, or Node/Python CI scripts to Superdirector's unified MCP endpoint (`147 tools · 5 layers · OAuth 2.0`, including REST-only `canvas_list`) and scoped REST APIs — zero secrets committed.
 
 - **MCP Setup & Full Tool Index (human guide):** [https://superdirector.app/docs/mcp](https://superdirector.app/docs/mcp)
 - **Generative Media API & Docs:** [https://superdirector.app/docs/generative](https://superdirector.app/docs/generative)
@@ -77,15 +77,15 @@ Reload the window and finish the browser OAuth sign-in. Full step-by-step client
 
 ---
 
-## 5 Layers on One MCP Server (136 Tools)
+## 5 Layers on One MCP Server (147 Tools)
 
 | Layer | Tools | What It Covers |
 | --- | ---: | --- |
 | Social insights | 15 | Tracked Instagram, TikTok, YouTube, and X accounts, standout posts, hooks, transcripts, Brand DNA |
-| Render Box | 17 | `render_ops`, `render_docs`, `render_routes`, `render_plan`, `render_quote`, `render_start`, `render_job`, `render_look`, `render_cancel`, sessions, Canvas FS |
-| Knowledge Index | 48 | 18 named tools (project context, memory, characters, open asset library) + 30 `world_*` immutable versioned scene-world tools |
+| Render Box | 16 | `render_ops`, `render_recipes`, `render_recipe`, `render_quote`, `render_start`, `render_job`, `render_look`, `render_cancel`, sessions, Canvas FS, plus REST-only `canvas_list` |
+| Knowledge Index | 55 | 22 named tools (`knowledge_brief`, `render_docs`, `render_routes`, `render_plan`, project context, memory, characters, open asset library) + 33 `world_*` immutable versioned scene-world tools |
 | Generative Media | 7 | `gen_models`, `gen_quote`, `gen_start`, `gen_job`, `gen_cancel`, `gen_voices`, `gen_voice_delete` |
-| Automations | 49 | Canvas routines, scheduling, scripts, carousels, finished videos, posting line, post results |
+| Automations | 54 | Canvas routines, scheduling, scripts, carousels, finished videos, posting line, post results |
 
 Catalog version: `2026.12.18.run11.v2` · **286 Render Box operations** across **89 families**, **over 190 skills** (193 on 2026-12-23), **1,724 cataloged methods** · **10 Generative Media modalities** across **11 live models** (`gen-rates-2027-v1`, starting at 0.5 credits, HMAC-SHA256 `quoteId` with 10-minute TTL, 100% auto-refund on failure, moderation, or cancellation).
 
@@ -176,7 +176,7 @@ See [`examples/python/render_ops.py`](examples/python/render_ops.py).
 
 ```mermaid
 flowchart LR
-  A["AI Client<br/>(Claude, ChatGPT, Codex, Cursor)"] -->|Streamable HTTP + OAuth 2.0| M["https://superdirector.app/mcp<br/>(136 tools · 5 layers)"]
+  A["AI Client<br/>(Claude, ChatGPT, Codex, Cursor)"] -->|Streamable HTTP + OAuth 2.0| M["https://superdirector.app/mcp<br/>(147 tools · 5 layers)"]
   B["CI / Node / Python Scripts"] -->|Bearer sdr_ API key| R["/api/v1/render & /api/v1/generative"]
   M --> FS["Shared Canvas FS<br/>(zero-upload asset paths)"]
   R --> FS
@@ -202,7 +202,7 @@ Repository: [enlightenanimation/render-box](https://github.com/enlightenanimatio
 | --- | --- | --- | ---: | ---: | --- |
 | **Free account** | `$0` | `$0` | `20` one-time (MCP starter) | — | Verified free accounts receive a separate one-time 20-credit MCP starter (no card required), `render_docs`, `render_ops`, and quotes |
 | **Starter** | `$29/mo` | `$23/mo` (`$276/yr`) | `300` | `60` | 7-day free trial with a card (separate from the free MCP starter); research, scripts, storyboards, Generative Media, Cloud Render Box (where your connected AI animates, edits, and renders videos), and MCP access |
-| **Growth** | `$199/mo` | `$159/mo` (`$1,908/yr`) | `2,000` | `240` | Everything in Starter plus 2 AI-run accounts (2 Canvases, up to 2 own accounts each), recurring workflows, and auto-publishing to Instagram image carousels and link-free X text posts |
+| **Growth** | `$199/mo` | `$159/mo` (`$1,908/yr`) | `2,000` | `240` | Everything in Starter plus 2 AI-run accounts (2 Canvases, up to 2 own accounts each), recurring workflows, and scheduled publishing across 4 platforms (20 formats): videos on Instagram, TikTok, YouTube and X, photos on Instagram, TikTok and X, and text posts on X |
 | **Extra account (Growth add-on)** | `+$99/mo` | — | `+1,000` | — | Recurring add-on on the same subscription |
 
 *Managed service is a separate offer (`$1,500–$20,000` prepaid cycle budget; 25% fee included, capped at `$5,000/cycle`) — see [https://superdirector.app/pricing](https://superdirector.app/pricing) and [https://superdirector.app/facts](https://superdirector.app/facts).*
